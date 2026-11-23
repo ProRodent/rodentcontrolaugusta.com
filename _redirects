@@ -1,16 +1,16 @@
-# Clean URLs — strip .html extension
+# Clean URLs - strip .html extension
 /about.html             /about                  301
 /contact.html           /contact                301
 /privacy.html           /privacy                301
 /terms.html             /terms                  301
 
-# Services — strip .html
+# Services - strip .html
 /services/:slug.html    /services/:slug         301
 
-# Areas — strip .html
+# Areas - strip .html
 /areas/:slug.html       /areas/:slug            301
 
-# Blog — strip .html
+# Blog - strip .html
 /blog/:slug.html        /blog/:slug             301
 
 # Trailing slash normalisation for index pages
